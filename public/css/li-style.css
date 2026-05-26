@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.li-lock-wrapper {
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	max-width: 600px;
+	margin: 50px auto;
+	padding: 40px 30px;
+	background: #ffffff;
+	border-radius: 16px;
+	border: 1px solid rgba(226, 232, 240, 0.8);
+	box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+	text-align: center;
+	box-sizing: border-box;
+	animation: liFadeIn 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.li-lock-icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 80px;
+	height: 80px;
+	margin-bottom: 24px;
+	background: rgba(99, 102, 241, 0.1);
+	color: #6366f1;
+	border-radius: 50%;
+	animation: liPadlockWiggle 2.5s ease-in-out infinite alternate;
+}
+
+.li-lock-icon svg {
+	width: 40px;
+	height: 40px;
+}
+
+.li-lock-message-content {
+	color: #334155;
+	font-size: 16px;
+	line-height: 1.6;
+}
+
+.li-lock-message-content h1,
+.li-lock-message-content h2,
+.li-lock-message-content h3 {
+	color: #0f172a;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 12px;
+}
+
+.li-lock-message-content p {
+	margin-bottom: 24px;
+}
+
+/* Fallback button styles if HTML uses normal buttons */
+.li-lock-message-content a.button,
+.li-lock-message-content a.wp-block-button__link {
+	display: inline-block;
+	background: #6366f1;
+	color: #ffffff !important;
+	padding: 12px 28px;
+	border-radius: 8px;
+	font-weight: 600;
+	text-decoration: none;
+	transition: background 0.2s ease, transform 0.1s ease;
+	box-shadow: 0 4px 6px -1px rgba(99, 102, 241, 0.4);
+}
+
+.li-lock-message-content a.button:hover,
+.li-lock-message-content a.wp-block-button__link:hover {
+	background: #4f46e5;
+	transform: translateY(-1px);
+}
+
+.li-lock-message-content a.button:active,
+.li-lock-message-content a.wp-block-button__link:active {
+	transform: translateY(0);
+}
+
+@keyframes liFadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(15px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+@keyframes liPadlockWiggle {
+	0% {
+		transform: rotate(-5deg);
+	}
+	100% {
+		transform: rotate(5deg);
+	}
+}
